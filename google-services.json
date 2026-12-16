@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "847101976727",
+    "project_id": "mobile-2d88b",
+    "storage_bucket": "mobile-2d88b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:847101976727:android:52de818a4b414da8a609d2",
+        "android_client_info": {
+          "package_name": "com.umm.modul6pushnotification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDP5ncic9NGzH7ZQlfn5ZATaDZGoQimwWw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

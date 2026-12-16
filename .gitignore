@@ -42,6 +42,5 @@ example
 /ios
 /android
 
-# Firebase credentials (do not commit)
-google-services.json
+# Firebase Admin SDK private key (do not commit)
 *firebase-adminsdk*.json
